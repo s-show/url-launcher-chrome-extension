@@ -230,7 +230,7 @@ export function OptionsApp() {
                 <div key={item.id} className="item-card">
                   <div className="item-icon">
                     <img
-                      src={`chrome://favicon/size/16@2x/${item.url}`}
+                      src={`https://www.google.com/s2/favicons?domain=${encodeURIComponent(new URL(item.url).hostname)}&sz=16`}
                       alt=""
                       onError={e => {
                         (e.target as HTMLImageElement).style.display = 'none';
